@@ -10,10 +10,62 @@
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:#f4faf6;color:var(--ink)}
 .wrap{max-width:980px;margin:auto;padding:22px}.nav{display:flex;align-items:center;gap:12px;padding:10px 0}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#0b9b6c,#07513d);display:grid;place-items:center;color:white;font-size:25px;font-weight:900;box-shadow:0 8px 20px #087f5b33}.brand{font-size:20px;font-weight:850;letter-spacing:.2px}.brand small{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:1.6px}
 .hero{margin-top:22px;background:linear-gradient(135deg,#e1f8e8,#f7fff8 60%,#d0f0df);border:1px solid #d2ebda;border-radius:30px;padding:clamp(24px,6vw,58px);overflow:hidden;position:relative}.pill{display:inline-block;background:white;color:var(--green);font-size:13px;font-weight:750;padding:8px 13px;border-radius:99px}.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.16;margin:18px 0 12px;color:#064d38}.hero p{font-size:17px;line-height:1.8;color:#456459;max-width:560px;margin:0 0 25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:white;text-decoration:none;font-weight:800;font-size:17px;padding:16px 24px;border-radius:15px;box-shadow:0 10px 22px #087f5b35}.btn:active{transform:translateY(1px)}.hint{font-size:12px;color:#61786d;margin-top:12px}.hero h1,.hero p,.hero .btn,.hero .hint{position:relative;z-index:1;max-width:100%}.hero-animation{display:block;position:relative;width:min(100%,350px);height:auto;aspect-ratio:437/389;object-fit:contain;border-radius:22px;margin:0 0 20px;box-shadow:0 16px 38px #063d2d38;border:1px solid #ffffffaa}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}.feature{background:white;border:1px solid #e3eee7;border-radius:19px;padding:19px}.feature b{display:block;margin:9px 0 5px}.feature span{font-size:13px;color:var(--muted);line-height:1.6}.ico{font-size:25px}.foot{text-align:center;color:var(--muted);font-size:12px;padding:24px 0 10px}@media(max-width:650px){.features{grid-template-columns:1fr}.hero h1,.hero p,.hero .btn,.hero .hint{max-width:100%}.hero-animation{position:relative;display:block;right:auto;bottom:auto;width:min(100%,310px);margin:22px auto 0;border-radius:18px}.hero p{max-width:100%}.btn{width:100%}}
+.shop{margin:24px 0}.shop input,.shop select{width:100%;padding:12px;margin-bottom:10px;border:1px solid #cfe3d8;border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.p{background:#fff;border:1px solid #e3eee7;border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:5px;font-size:14px}
+.p img{width:100%;aspect-ratio:1;object-fit:contain;border-radius:10px}.p small{color:var(--muted)}.p s{color:#999;margin-right:5px}.p .of{color:#b3261e;font-weight:700}.p a{margin-top:auto;text-align:center;background:var(--green);color:#fff;text-decoration:none;border-radius:10px;padding:8px;font-weight:700}
+.hero a.btn[download]{z-index:3;animation:press 1.4s infinite}
+.hero a.btn[download]::after{content:'👆';position:absolute;right:12%;top:55%;font-size:44px;line-height:1;pointer-events:none;filter:drop-shadow(0 4px 5px #0006);animation:tap 1.4s infinite}
+@keyframes tap{0%,100%{transform:translate(10px,16px)}45%,55%{transform:translate(0,0) scale(.85)}}
+@keyframes press{0%,40%{box-shadow:0 0 0 0 #087f5b88}50%{transform:scale(.96)}80%,100%{box-shadow:0 0 0 18px #087f5b00}}
 </style></head>
 <body><main class="wrap">
 <header class="nav"><div class="logo">B</div><div class="brand">ONLINE BAZZAR<small>YOUR DAILY GROCERY STORE</small></div></header>
-<section class="hero"><span class="pill">🛒 আপনার হাতের মুঠোয় বাজার</span><h1>বাজার করুন সহজে,<br>ঘরে বসেই।</h1><p>Online Bazzar অ্যাপের মাধ্যমে প্রয়োজনীয় পণ্য দেখুন, অফার জানুন এবং সহজে অর্ডার করুন।</p><img class="hero-animation" src="shopping-cart-animation.gif" alt="Online Bazzar animated shopping cart"><a class="btn" href="online-bazzar.apk" download>⬇ Android অ্যাপ ডাউনলোড করুন</a><div class="hint">Android ফোনের জন্য · APK ফাইল · ডাউনলোডের পর ইনস্টল করুন</div></section>
+<section class="hero"><span class="pill">🛒 আপনার হাতের মুঠোয় বাজার</span><h1>বাজার করুন সহজে,<br>ঘরে বসেই।</h1><p>Online Bazzar অ্যাপের মাধ্যমে প্রয়োজনীয় পণ্য দেখুন, অফার জানুন এবং সহজে অর্ডার করুন।</p><img class="hero-animation" src="shopping-cart-animation.gif" alt="Online Bazzar animated shopping cart"><a class="btn" href="online-bazzar.apk" download>⬇ Android অ্যাপ ডাউনলোড করুন</a><a class="btn" style="margin-top:12px;background:#13241d" href="https://onlinebazzar.chakrabortymr711316.workers.dev/shop.html">🛒 ওয়েব থেকে অর্ডার করুন</a><div class="hint">Android ফোনের জন্য · APK ফাইল · ডাউনলোডের পর ইনস্টল করুন</div></section>
+<section class="shop" id="products"><h2>আমাদের পণ্য</h2>
+<input id="q" type="search" placeholder="পণ্য খুঁজুন…" aria-label="পণ্য খুঁজুন">
+<select id="cat" aria-label="ক্যাটাগরি"><option value="">সব ক্যাটাগরি</option></select>
+<p id="msg">পণ্য লোড হচ্ছে…</p><div id="grid"></div></section>
 <section class="features"><article class="feature"><div class="ico">🥦</div><b>দৈনন্দিন বাজার</b><span>প্রয়োজনীয় পণ্য এক জায়গায় দেখুন।</span></article><article class="feature"><div class="ico">🎁</div><b>আকর্ষণীয় অফার</b><span>পণ্যের অফার ও বিশেষ ডিল খুঁজে নিন।</span></article><article class="feature"><div class="ico">🏠</div><b>সহজ অর্ডার</b><span>মোবাইল থেকেই পছন্দের পণ্য অর্ডার করুন।</span></article></section>
 <footer class="foot">© Online Bazzar · সহজ বাজার, আপনার পাশে</footer>
-</main></body></html>
+</main><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+(function(){
+const $=id=>document.getElementById(id),el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
+const fail=()=>{$('msg').textContent='পণ্য লোড করা যায়নি। ইন্টারনেট দেখে পেজটি আবার খুলুন।'};
+if(!window.firebase||!firebase.firestore)return fail();
+firebase.initializeApp({apiKey:'AIzaSyB7dGWz1-afNF6XUnMCcQBdMDtpZg4tv_k',projectId:'online-bazzzar27'});
+const db=firebase.firestore();
+let products=[],offers={},ready=false;
+const live=o=>!o.end||Date.now()<=new Date(o.end+'T23:59:59').getTime();
+function units(p){
+  const a=p.grades&&p.grades.length?p.grades.flatMap(g=>g.units.map(u=>Object.assign({},u,{n:g.g+' · '+u.n}))):(p.units||[]);
+  const o=offers[p.id];if(!o||o.type==='free')return a;
+  return a.map(u=>{const n=o.type==='pct'?Math.round(u.p*(100-o.val))/100:u.n===o.unit?+o.val:+u.p;return n<+u.p?Object.assign({},u,{p:n,m:u.p,off:true}):u});
+}
+function draw(){
+  if(!ready)return;
+  const q=$('q').value.trim().toLowerCase(),c=$('cat').value,g=$('grid');g.textContent='';
+  const list=products.filter(p=>(!c||(p.cats||[]).includes(c))&&(!q||[p.name,p.co,JSON.stringify(p.alias||p.alt||'')].join(' ').toLowerCase().includes(q)));
+  list.forEach(p=>{
+    const d=el('article','','p'),src=(p.photos&&p.photos[0])||p.photo;
+    if(src){const i=el('img');i.src=src;i.alt=p.name;i.loading='lazy';d.append(i)}
+    if(p.co)d.append(el('small',p.co));
+    d.append(el('b',p.name));
+    units(p).forEach(u=>{const r=el('div');if((u.off||p.mrpOn)&&+u.m>+u.p)r.append(el('s','₹'+u.m));r.append('₹'+u.p+' · '+u.n);d.append(r)});
+    const o=offers[p.id];if(o&&o.type==='free')d.append(el('div','🎁 '+o.unit+' × '+o.buy+' কিনলে '+o.free+'টি '+(o.gift||'')+' ফ্রি','of'));
+    const a=el('a','অর্ডার করুন');a.href='https://onlinebazzar.chakrabortymr711316.workers.dev/shop.html';d.append(a);g.append(d);
+  });
+  $('msg').textContent=list.length?'':(products.length?'কোনো পণ্য মেলেনি।':'এখনো কোনো পণ্য নেই।');
+}
+db.collection('products').onSnapshot(s=>{
+  products=s.docs.map(d=>d.data()).sort((a,b)=>b.id-a.id);ready=true;
+  const sel=$('cat'),old=sel.value;sel.length=1;
+  [...new Set(products.flatMap(p=>p.cats||[]))].forEach(c=>sel.add(new Option(c,c)));
+  sel.value=old;if(sel.selectedIndex<0)sel.value='';draw();
+},fail);
+db.collection('meta').onSnapshot(s=>{offers={};s.docs.filter(d=>d.id.startsWith('offer_')).forEach(d=>{const o=d.data();if(live(o))offers[o.pid]=o});draw()},()=>{});
+$('q').oninput=draw;$('cat').onchange=draw;
+})();
+</script>
+</body></html>
